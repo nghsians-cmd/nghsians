@@ -1304,6 +1304,18 @@ header.scrolled .user-icon-btn:hover { color: rgba(var(--gold), 1); border-color
 /* ============================================================
    NEWS CARD — 27FORM & 27REP VINTAGE POSTER STYLE
    ============================================================ */
+
+/* Trailer campaign treatment inspired by the supplied cinematic poster palette. */
+.news-card-27.trailer-feature{background:linear-gradient(125deg,#17284b 0%,#111725 56%,#49271f 100%);color:#f7f4ef;border:1px solid rgba(255,157,82,.78);box-shadow:0 18px 58px rgba(2,7,18,.55),inset 0 1px rgba(255,255,255,.08);border-radius:12px}
+.news-card-27.trailer-feature::before{height:5px;background:linear-gradient(90deg,#ff7b3d,#ffc16b,#566d9b)}
+.news-card-27.trailer-feature .news-card-27-poster{border-color:#10182b;outline-color:#ff9a59;background:#10182b}
+.news-card-27.trailer-feature .news-card-27-caption,.news-card-27.trailer-feature .news-card-27-ribbon{background:linear-gradient(90deg,#b64128,#ef7d42);color:#fff5e8;border-color:#ffb46c;box-shadow:3px 3px 0 #0b1020}
+.news-card-27.trailer-feature .news-card-27-title{color:#fff7ed}
+.news-card-27.trailer-feature .news-card-27-title sup{color:#ffae69}
+.news-card-27.trailer-feature .news-card-27-desc{color:#d4d8e2}
+.news-card-27.trailer-feature .news-card-27-pill{background:rgba(13,20,38,.8);border-color:rgba(255,173,105,.58);color:#ffe2c5;box-shadow:none}
+.news-card-27.trailer-feature .news-footer{border-color:rgba(255,173,105,.35)!important}
+.news-card-27.trailer-feature .btn-27{background:linear-gradient(135deg,#e76838,#a93428);border-color:#10182b;box-shadow:4px 4px 0 #10182b}
 .news-card-27 {
   background: #ede3c8;
   color: #201812;
@@ -1585,14 +1597,14 @@ header.scrolled .user-icon-btn:hover { color: rgba(var(--gold), 1); border-color
   <div class="popup-card popup-card-27" role="dialog" aria-modal="true" aria-labelledby="newsPopupTitle" aria-describedby="newsPopupText">
     <button class="popup-close popup-close-27" onclick="closeNewsPopup()" aria-label="Close announcement">✕</button>
     <div class="popup-image popup-image-27">
-      <img src="image-8.png" alt="NGHS 60th Sign Day Batch 27 celebration" onerror="this.hidden=true">
-      <div class="popup-badge-27">BATCH 27 · SIGN DAY HAPPENED</div>
+      <img src="NGHS%2060TH%20THUMB.png" alt="NGHS 60th Sign Day Official Trailer" onerror="this.hidden=true">
+      <div class="popup-badge-27">BATCH 27 · OFFICIAL TRAILER</div>
     </div>
     <div class="popup-content popup-content-27">
       <time datetime="2026-11-12" class="announcement-date" style="color:#5a4a38;font-weight:700">12 November 2026 · Thursday</time>
-      <h2 id="newsPopupTitle" class="popup-title-27">NGHS 60th Sign Day Happened</h2>
-      <p id="newsPopupText" class="popup-text-27">The 60th Sign Day happened on Thursday, 12 November. Thank you for being a part of it and making this celebration unforgettable.</p>
-      <span class="btn-27" style="display:block;width:100%;text-align:center;cursor:default;">SIGN DAY HAPPENED</span>
+      <h2 id="newsPopupTitle" class="popup-title-27">NGHS 60th Sign Day Official Trailer</h2>
+      <p id="newsPopupText" class="popup-text-27">The official trailer premieres Monday, 14 December 2026 at 8:00 PM. Celebrate the story of Batch ’27 and the school’s 60th graduating batch.</p>
+      <a class="btn-27" href="https://youtu.be/5Q3HD1TQTTM" target="_blank" rel="noopener noreferrer" style="display:flex;width:100%;text-align:center;">WATCH TRAILER</a>
     </div>
   </div>
 </div>
@@ -1677,7 +1689,7 @@ header.scrolled .user-icon-btn:hover { color: rgba(var(--gold), 1); border-color
       </div>
 
       <div class="hero27-btn-wrap" id="hero27Btn">
-        <span class="btn-27" aria-disabled="true" style="cursor:default;">SIGN DAY HAPPENED</span>
+        <a class="btn-27" href="https://youtu.be/5Q3HD1TQTTM" target="_blank" rel="noopener noreferrer">WATCH TRAILER</a>
       </div>
     </div>
 
@@ -1721,23 +1733,15 @@ header.scrolled .user-icon-btn:hover { color: rgba(var(--gold), 1); border-color
 
   <div class="wrap">
 
-    <!-- ===== IFTAR FILM ===== -->
-    <section id="iftar-film" class="reveal" style="padding-top:32px;padding-bottom:32px">
-      <div class="film-container" style="position:relative;">
-        <div class="film-header">
-          <span class="film-badge-pill"><span class="film-dot"></span>NGHS IFTAAR 2026 FILM</span>
-        </div>
-        <div class="film-video-wrap">
-          <iframe src="https://www.youtube.com/embed/K9UMprOpW1g?rel=0&modestbranding=1"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        </div>
-        <div class="film-footer">
-          <div>
-            <div class="film-footer-title">প্রাক্তন ছাত্র পুনর্মিলনী ও ইফতার মাহফিল ২০২৬</div>
-            <div class="film-footer-sub">Relive the warmth, nostalgia, and brotherhood.</div>
-          </div>
-          <a href="https://youtu.be/K9UMprOpW1g" target="_blank" class="btn btn--orange" style="font-size:0.85rem;padding:8px 20px;">Watch Highlights</a>
-        </div>
+    <!-- ===== NGHS 60TH SIGN DAY OFFICIAL TRAILER ===== -->
+    <section id="trailer-premiere" class="reveal" style="padding-top:32px;padding-bottom:32px">
+      <div class="film-container" style="position:relative;border:1px solid rgba(255,145,69,.78);box-shadow:0 0 0 2px rgba(255,145,69,.16),0 18px 60px rgba(4,9,22,.65);background:linear-gradient(145deg,#1b2946,#11131b 58%,#4e271f)">
+        <div class="film-header"><span class="film-badge-pill"><span class="film-dot"></span>NGHS 60TH SIGN DAY · OFFICIAL TRAILER</span></div>
+        <a href="https://youtu.be/5Q3HD1TQTTM" target="_blank" rel="noopener noreferrer" style="display:block;position:relative;aspect-ratio:16/9;overflow:hidden">
+          <img src="NGHS%2060TH%20THUMB.png" alt="NGHS 60th Sign Day Official Trailer" style="width:100%;height:100%;object-fit:cover">
+          <span style="position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.42);color:#ffbd76;font-size:clamp(1.2rem,4vw,2.5rem);font-weight:900;letter-spacing:.12em;text-shadow:0 3px 18px #000">COMING SOON · 14 DEC · 8 PM</span>
+        </a>
+        <div class="film-footer"><div><div class="film-footer-title">This is our field. This is our sixty.</div><div class="film-footer-sub">Official trailer premiere · Monday, 14 December 2026 · 8:00 PM</div></div><a href="https://youtu.be/5Q3HD1TQTTM" target="_blank" rel="noopener noreferrer" class="btn btn--orange" style="font-size:0.85rem;padding:8px 20px;">Watch Trailer</a></div>
       </div>
     </section>
 
@@ -1880,31 +1884,31 @@ header.scrolled .user-icon-btn:hover { color: rgba(var(--gold), 1); border-color
       </div>
       <a href="news/" class="btn btn--ghost" aria-label="Browse all NGHSIANS news">GO TO NEWS <span aria-hidden="true">→</span></a>
 
-      <!-- ===== FEATURED NEWS: BATCH 27 SIGN DAY COMPLETED ===== -->
-      <article class="news-card-27 reveal">
+      <!-- ===== FEATURED NEWS: 60TH SIGN DAY OFFICIAL TRAILER ===== -->
+      <article class="news-card-27 trailer-feature reveal">
         <div class="news-card-27-poster-wrap">
           <div class="news-card-27-poster">
-            <img src="image-8.png" loading="lazy" alt="Batch 27 60th Sign Day celebration poster">
-            <div class="news-card-27-caption">NASIRABAD GOVERNMENT HIGH SCHOOL</div>
+            <img src="NGHS%2060TH%20THUMB.png" loading="lazy" alt="NGHS 60th Sign Day Official Trailer">
+            <div class="news-card-27-caption">OFFICIAL TRAILER · PREMIERES 14 DECEMBER</div>
           </div>
         </div>
         <div class="news-card-27-content">
-          <div class="news-card-27-ribbon">BATCH 27 · SIGN DAY HAPPENED</div>
-          <h3 class="news-card-27-title">NGHS 60<sup>th</sup> Sign Day Happened</h3>
+          <div class="news-card-27-ribbon">BATCH 27 · OFFICIAL TRAILER</div>
+          <h3 class="news-card-27-title">NGHS 60<sup>th</sup> Sign Day Official Trailer</h3>
           <p class="news-card-27-desc">
-            The 60th Sign Day happened on Thursday, 12 November. Thank you for being a part of it and making this milestone celebration so special.
+            The official trailer premieres Monday, 14 December 2026 at 8:00 PM, celebrating Batch ’27 and NGHS’s 60th graduating batch.
           </p>
           <div class="news-card-27-meta">
-            <span class="news-card-27-pill">EVENT COMPLETED</span>
+            <span class="news-card-27-pill">TRAILER PREMIERE</span>
             <span class="news-card-27-pill">BATCH: 2027</span>
-            <span class="news-card-27-pill">12 NOVEMBER 2026 · THURSDAY</span>
+            <span class="news-card-27-pill">14 DECEMBER 2026 · 8:00 PM</span>
             <span class="news-card-27-pill">CHATTOGRAM</span>
           </div>
           <div class="news-card-27-actions">
-            <span class="btn-27" aria-disabled="true" style="cursor:default;">SIGN DAY HAPPENED</span>
+            <a class="btn-27" href="https://youtu.be/5Q3HD1TQTTM" target="_blank" rel="noopener noreferrer">WATCH TRAILER</a>
           </div>
           <div class="news-footer" style="margin-top:20px;border-top:2px dashed rgba(32,24,18,0.25);padding-top:12px;width:100%;">
-            <time datetime="2026-10-09" style="font-weight:700;color:#5a4a38;font-size:12px;letter-spacing:1px;text-transform:uppercase;">9 October 2026 · Batch 27 Committee</time>
+            <time datetime="2026-12-14" style="font-weight:700;color:#ffb46c;font-size:12px;letter-spacing:1px;text-transform:uppercase;">Monday · 14 December 2026 · 8:00 PM</time>
           </div>
         </div>
       </article>
