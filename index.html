@@ -1316,6 +1316,8 @@ header.scrolled .user-icon-btn:hover { color: rgba(var(--gold), 1); border-color
 .news-card-27.trailer-feature .news-card-27-pill{background:rgba(13,20,38,.8);border-color:rgba(255,173,105,.58);color:#ffe2c5;box-shadow:none}
 .news-card-27.trailer-feature .news-footer{border-color:rgba(255,173,105,.35)!important}
 .news-card-27.trailer-feature .btn-27{background:linear-gradient(135deg,#e76838,#a93428);border-color:#10182b;box-shadow:4px 4px 0 #10182b}
+
+.share-story-button{cursor:pointer}.share-story-button:disabled{opacity:.62;cursor:wait}.news-card-27-actions .share-story-button{background:linear-gradient(135deg,#172543,#4b2b2b);color:#fff1df;border-color:#ffad69}.news-card-27-actions .share-story-button:hover{background:linear-gradient(135deg,#26385c,#733b2b)}.share-story-button:focus-visible{outline:2px solid #ffb16f;outline-offset:3px}
 .news-card-27 {
   background: #ede3c8;
   color: #201812;
@@ -1690,6 +1692,7 @@ header.scrolled .user-icon-btn:hover { color: rgba(var(--gold), 1); border-color
 
       <div class="hero27-btn-wrap" id="hero27Btn">
         <a class="btn-27" href="https://youtu.be/5Q3HD1TQTTM" target="_blank" rel="noopener noreferrer">WATCH TRAILER</a>
+            <button class="btn-27 share-story-button" type="button" data-story-share>SHARE TO STORY</button>
       </div>
     </div>
 
@@ -2681,5 +2684,6 @@ header.scrolled .user-icon-btn:hover { color: rgba(var(--gold), 1); border-color
 
 })();
 </script>
+<script src="news/share-story.js?v=1" defer></script>
 </body>
 </html>
