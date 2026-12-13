@@ -14,8 +14,8 @@
     }
     window.setTimeout(()=>body.classList.remove('language-switching'),260);
   }
-  let initial='en';
-  try{initial=localStorage.getItem('nghsians-news-language')||'en'}catch(e){}
+  let initial=body.dataset.defaultLanguage==='bn'?'bn':'en';
+  try{initial=localStorage.getItem('nghsians-news-language')||initial}catch(e){}
   document.querySelectorAll('[data-set-language]').forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.setLanguage)));
   setLanguage(initial,false);
 
