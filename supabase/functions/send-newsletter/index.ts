@@ -166,7 +166,7 @@ Deno.serve(async (req: Request) => {
     if (!isTest) {
       const rec = await supabase.rpc('newsletter_admin_record_send', {
         p_pin: pin, p_subject: subject, p_preview: preheader,
-        p_body: htmlBody, p_sent_by: adminEmail, p_recipients: JSON.stringify(recipients),
+        p_body: htmlBody, p_sent_by: adminEmail, p_recipients: recipients,
       });
       if (rec.error) throw new Error('Could not log the send: ' + rec.error.message);
       sendId = (rec.data as any)?.send_id ?? null;
@@ -186,11 +186,12 @@ Deno.serve(async (req: Request) => {
         to: [r.email],
         subject,
         // mailer.html sends the complete responsive HTML (header, hero, CTA and footer).
-      html,
-      // Inline attachments (e.g. the embedded hero image via cid:hero) ride along
-      // with every email. Nothing is persisted to storage.
-      attachments: (body.attachments ?? []),
-    }));
+        html,
+        // Inline attachments (e.g. the embedded hero image via cid:hero) ride along
+        // with every email. Nothing is persisted to storage.
+        attachments: body.attachments ?? [],
+      };
+    });
 
     let sent = 0;
     let failed = 0;
