@@ -1183,7 +1183,11 @@ async function edgeFetch(payload) {
   try {
     resp = await fetch(MAILER.edgeUrl, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: 'Bearer ' + token,
+        apikey: SUPABASE_KEY
+      },
       body: JSON.stringify(payload)
     });
   } catch (e) {
